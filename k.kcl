@@ -1,6 +1,6 @@
 package {
     name = "template_sourcemap"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0379 K 模板错误映射 (数据格式与安全 / 模板与生成)"

@@ -1,7 +1,7 @@
 namespace template_sourcemap;
 
 import std;
-import .internal.core;
+import .internal.template_sourcemap_core;
 
 struct MapSpan {
     out_start: i64 = 0,
@@ -28,7 +28,7 @@ fn sourcemap_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn add_span(sm: SourceMap&, out_start: i64, out_end: i64, src_line: i64, src_col: i64) -> bool {
-    if sm.count >= 16 || !core::span_valid(out_start, out_end, src_line, src_col) {
+    if sm.count >= 16 || !template_sourcemap_core::span_valid(out_start, out_end, src_line, src_col) {
         return false;
     }
     sm.spans[sm.count] = MapSpan { out_start: out_start, out_end: out_end, src_line: src_line, src_col: src_col };

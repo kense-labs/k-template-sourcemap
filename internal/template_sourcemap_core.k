@@ -1,4 +1,4 @@
-namespace core;
+namespace template_sourcemap_core;
 
 import std;
 

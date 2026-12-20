@@ -1,0 +1,8 @@
+{
+  "scope": "模板错误源码位置映射表，按输出字节偏移有序记录映射段并反查对应的模板 (line, col)，严格拒绝越界或未映射偏移。",
+  "domain": "覆盖不同输出偏移 (0..12)、映射段边界与未覆盖空洞/负偏移共 26 组样本。",
+  "mutant": [
+    "if out_offset >= s.out_start && out_offset < s.out_end {",
+    "if out_offset >= s.out_start && out_offset <= s.out_end + 10 {"
+  ]
+}

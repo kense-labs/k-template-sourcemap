@@ -12,5 +12,9 @@ fn main() {
     // Gap at offset 5..6 unmapped
     let rc_g = template_sourcemap::source_location(sm, 5, loc);
     assert(rc_g == 2 && !loc.found && template_sourcemap::sourcemap_diagnostic(rc_g) == "unmapped_location");
+
+    // Invalid span & negative offset
+    assert(!template_sourcemap::add_span(sm, 5, 2, 1, 1));
+    assert(template_sourcemap::source_location(sm, -1, loc) == 1);
     print("E2E OK");
 }

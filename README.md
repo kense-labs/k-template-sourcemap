@@ -1,6 +1,6 @@
 # k-template-sourcemap
 
-K0379 · 模板错误映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0379 · 模板错误映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 模板错误源码位置映射表，按输出字节偏移有序记录映射段并反查对应的模板 (line, col)，严格拒绝越界或未映射偏移。
 
@@ -11,7 +11,7 @@ K0379 · 模板错误映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import template_sourcemap;`：
 
 ```sh
-k add kense-labs/k-template-sourcemap --version "^0.1.0"
+k add kense-labs/k-template-sourcemap --version "^0.1.1"
 k lock
 k audit
 ```
